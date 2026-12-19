@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-19T00:02:42.765Z",
+  "slug": "yamagen",
+  "name": "Yamagen",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Restaurants",
+    "niche": "restaurants",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433657799",
+    "address": "53 Victoria Street, Christchurch"
+  },
+  "social": {},
+  "about": {},
+  "before": {
+    "url": "https://www.yamagen.co.nz",
+    "domain": "yamagen.co.nz",
+    "finalUrl": "https://www.yamagen.co.nz/",
+    "title": "Index.html",
+    "pages": 1,
+    "score": 56,
+    "assessedAt": "2026-12-18T11:52:59.776Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ]
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/yamagen/",
+    "repoUrl": "https://github.com/tova-studio/yamagen",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-19T00:02:42.765Z"
+  }
+}
